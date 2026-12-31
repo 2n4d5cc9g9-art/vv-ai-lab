@@ -1,0 +1,5 @@
+name: "emotion_expression"
+title: "情感表达与人物灵魂"
+description: "用户要人物情感、表情、眼神、呼吸、微动作、台词情绪或动画灵魂感时使用，把情绪转折写进分镜、首尾帧和提示词。"
+category: "Media"
+include_in_prompt: true
