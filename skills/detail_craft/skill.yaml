@@ -1,0 +1,5 @@
+name: "detail_craft"
+title: "细节刻画"
+description: "用户要细节刻画、场景细节拉满、人物卡、服装武器一致或画面高级感时使用，把可感知细节写进分镜、首尾帧和提示词。"
+category: "Media"
+include_in_prompt: true
