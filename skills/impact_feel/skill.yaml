@@ -1,0 +1,5 @@
+name: "impact_feel"
+title: "打击感"
+description: "用户要打斗打击感、命中停顿、震屏、冲击波、受击反馈、处决重量感时使用，把打击感写进分镜和提示词。"
+category: "Media"
+include_in_prompt: true
