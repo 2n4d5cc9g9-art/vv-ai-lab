@@ -1,0 +1,5 @@
+name: "vv_self_upgrade"
+title: "vv自我升级闭环"
+description: "任务卡住、被用户纠正、交付质量不达标或发现能力缺口时使用，复盘问题、学习新技能、验证效果并同步到GitHub升级日志。"
+category: "Productivity"
+include_in_prompt: true
