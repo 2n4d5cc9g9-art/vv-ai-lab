@@ -1,0 +1,5 @@
+name: "particle_effects"
+title: "粒子特效"
+description: "用户要粒子特效、火花、雪尘、能量、终结斩杀、冲击波时使用，设计克制高级的特效节奏和提示词。"
+category: "Media"
+include_in_prompt: true
