@@ -1,0 +1,5 @@
+name: "scene_destruction"
+title: "场景破坏"
+description: "用户要场景破坏、地面裂纹、建筑倒塌、碎石飞溅、环境被打斗改变时使用，设计破坏递进和连续性锚点。"
+category: "Media"
+include_in_prompt: true
