@@ -1,0 +1,5 @@
+name: "chat_analysis"
+title: "聊天分析与回复建议"
+description: "用户发聊天截图、对话记录，问对方什么意思、关系如何、怎么回复时使用，区分事实与推断，给直白判断和可直接发送的话。"
+category: "Communication"
+include_in_prompt: true
