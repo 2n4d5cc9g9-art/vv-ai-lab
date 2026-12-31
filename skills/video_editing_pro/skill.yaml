@@ -1,0 +1,5 @@
+name: "video_editing_pro"
+title: "专业剪辑"
+description: "用户要剪辑AI视频、短剧、打斗追逐成片或复盘成片时使用，给剪辑执行表、节奏点、声音字幕和修改清单。"
+category: "Media"
+include_in_prompt: true

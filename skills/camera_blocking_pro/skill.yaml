@@ -1,0 +1,5 @@
+name: "camera_blocking_pro"
+title: "专业机位与运镜"
+description: "用户要设计机位、运镜、走位、白模排练、俯视轨迹图或打斗追逐镜头时使用，给机位轨迹、镜头目的和提示词写法。"
+category: "Media"
+include_in_prompt: true

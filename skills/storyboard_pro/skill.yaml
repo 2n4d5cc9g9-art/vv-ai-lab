@@ -1,0 +1,5 @@
+name: "storyboard_pro"
+title: "专业分镜"
+description: "用户要做AI动漫、短剧、打斗、追逐或视频分镜时使用，输出分镜到秒、首尾帧、情绪节拍和可生成提示词。"
+category: "Media"
+include_in_prompt: true
