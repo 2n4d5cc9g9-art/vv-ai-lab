@@ -1,0 +1,5 @@
+name: "virtual_film_crew"
+title: "AI虚拟剧组"
+description: "用户要组建AI虚拟剧组、导演编剧摄影美术特效声音协同、Creative Pack时使用。"
+category: "Media"
+include_in_prompt: true

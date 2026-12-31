@@ -1,0 +1,5 @@
+name: "animated_short_film_pipeline"
+title: "AI短片完整流水线"
+description: "用户要做完整AI短片、角色设定表、剧本圣经、关键帧、Mega Prompt、旁白、FFmpeg合成时使用，统一画幅和首尾帧衔接。"
+category: "Media"
+include_in_prompt: true
