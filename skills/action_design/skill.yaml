@@ -1,0 +1,5 @@
+name: "action_design"
+title: "动作设计"
+description: "用户要打斗、追逐、跑酷、招式拆解、受力惯性时使用，设计干净利落不重复的动作。"
+category: "Media"
+include_in_prompt: true

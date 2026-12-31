@@ -1,0 +1,5 @@
+name: "cover_title_hook"
+title: "封面与标题"
+description: "用户要漫剧封面、标题、发布文案、点击率时使用，设计8字内标题和人物特写封面。"
+category: "Media"
+include_in_prompt: true

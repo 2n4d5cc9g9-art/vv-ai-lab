@@ -1,0 +1,5 @@
+name: "worldbuilding_character"
+title: "世界观与人物小传"
+description: "用户要漫剧世界观、人物小传、主线设定、城市群角色时使用，写清人物欲望、恐惧和关系。"
+category: "Media"
+include_in_prompt: true

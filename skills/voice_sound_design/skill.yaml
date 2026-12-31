@@ -1,0 +1,5 @@
+name: "voice_sound_design"
+title: "配音与声音设计"
+description: "用户要漫剧配音、台词情绪、环境声、BGM、音效时使用，设计声音节奏和情绪。"
+category: "Media"
+include_in_prompt: true

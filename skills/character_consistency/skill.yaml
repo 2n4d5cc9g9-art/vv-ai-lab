@@ -1,0 +1,5 @@
+name: "character_consistency"
+title: "人物一致性"
+description: "用户要漫剧人物跨集不崩、角色卡、服装武器一致、首尾帧一致时使用，锁定脸、发型、服装、武器和标志物。"
+category: "Media"
+include_in_prompt: true

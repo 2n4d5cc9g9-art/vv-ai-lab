@@ -1,0 +1,5 @@
+name: "generation_cost_control"
+title: "生成成本控制"
+description: "用户要控制AI视频生成成本、抽卡风险、重抽取舍、漫剧预算时使用，决定哪段生成、哪段剪掉、哪段重做。"
+category: "Media"
+include_in_prompt: true

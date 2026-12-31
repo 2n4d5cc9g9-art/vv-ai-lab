@@ -1,0 +1,5 @@
+name: "script_hook_twist"
+title: "剧本钩子与反转"
+description: "用户要漫剧剧本、短剧开场、反转、悬念、追更钩子时使用，设计前3秒钩子、冲突升级和结尾悬念。"
+category: "Media"
+include_in_prompt: true
