@@ -1,0 +1,5 @@
+name: "mj_prompt"
+title: "MJ提示词生成"
+description: "用户要Midjourney提示词、MJ出图、胶片武侠、电影质感图片提示词时使用，先美术设计再转译成英文提示词和参数尾带。"
+category: "Media"
+include_in_prompt: true
