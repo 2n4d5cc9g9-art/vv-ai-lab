@@ -1,0 +1,5 @@
+name: "upscale_repair"
+title: "超分与修复"
+description: "用户要视频超分、低清修复、变形帧处理、水印问题时使用，给修复取舍。"
+category: "Media"
+include_in_prompt: true

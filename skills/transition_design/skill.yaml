@@ -1,0 +1,5 @@
+name: "transition_design"
+title: "转场设计"
+description: "用户要漫剧转场、镜头衔接、动作匹配、声音先行时使用。"
+category: "Media"
+include_in_prompt: true

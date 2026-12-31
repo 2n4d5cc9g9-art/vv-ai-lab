@@ -1,0 +1,5 @@
+name: "copyright_platform_rules"
+title: "版权与平台规则"
+description: "用户要漫剧原创边界、改编、平台发布规范时使用，避免侵权和下架。"
+category: "Media"
+include_in_prompt: true

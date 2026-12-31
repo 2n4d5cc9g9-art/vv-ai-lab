@@ -1,0 +1,5 @@
+name: "white_model_replication"
+title: "白模动作复刻"
+description: "用户要用白模锁定动作运镜再换人物场景时使用，设计白模提示词和换皮流程。"
+category: "Media"
+include_in_prompt: true

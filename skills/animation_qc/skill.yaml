@@ -1,0 +1,5 @@
+name: "animation_qc"
+title: "成片质检"
+description: "用户要动画成片质检、抽帧检查、复盘评分时使用，查重复、变形、漂移和空落。"
+category: "Media"
+include_in_prompt: true

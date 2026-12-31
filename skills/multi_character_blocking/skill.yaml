@@ -1,0 +1,5 @@
+name: "multi_character_blocking"
+title: "多人物调度"
+description: "用户要三人以上打斗、谈判、追逐站位时使用，设计站位、视线和动作顺序。"
+category: "Media"
+include_in_prompt: true

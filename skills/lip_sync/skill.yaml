@@ -1,0 +1,5 @@
+name: "lip_sync"
+title: "口型同步"
+description: "用户要漫剧台词口型、配音对齐、呼吸停顿时使用，设计短台词和口型节奏。"
+category: "Media"
+include_in_prompt: true

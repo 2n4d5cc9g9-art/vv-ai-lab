@@ -1,0 +1,5 @@
+name: "color_grading"
+title: "调色"
+description: "用户要动画调色、冷暖统一、夜景不脏、肤色稳定时使用。"
+category: "Media"
+include_in_prompt: true

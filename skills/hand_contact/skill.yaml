@@ -1,0 +1,5 @@
+name: "hand_contact"
+title: "手部与接触点"
+description: "用户要握刀、抓手、拳头接触、手部特写时使用，避免手指融合和接触穿模。"
+category: "Media"
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: "physics_realism"
+title: "物理真实感"
+description: "用户要动画重力、惯性、布料头发、碎石雪尘落点时使用，避免人物飘和动作假。"
+category: "Media"
+include_in_prompt: true

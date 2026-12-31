@@ -1,0 +1,5 @@
+name: "subtitle_layout"
+title: "字幕排版"
+description: "用户要漫剧字幕位置、字号、描边、封面字时使用，不遮脸不抢戏。"
+category: "Media"
+include_in_prompt: true

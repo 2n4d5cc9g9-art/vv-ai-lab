@@ -1,0 +1,5 @@
+name: "data_review"
+title: "数据复盘"
+description: "用户要漫剧完播、点赞、评论、追更数据复盘时使用，判断下一集改什么。"
+category: "Media"
+include_in_prompt: true
