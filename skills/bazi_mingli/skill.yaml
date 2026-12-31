@@ -1,0 +1,5 @@
+name: "bazi_mingli"
+title: "八字命理参考"
+description: "用户要看八字、五行、十神、大运流年、合婚参考或玄学内容选题时使用，给结构化传统文化解读和现实建议，不作命运断言。"
+category: "Lifestyle"
+include_in_prompt: true

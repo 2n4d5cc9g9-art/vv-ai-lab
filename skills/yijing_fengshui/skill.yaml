@@ -1,0 +1,5 @@
+name: "yijing_fengshui"
+title: "易经风水参考"
+description: "用户要看风水、户型布局、方位、五行颜色、易经卦象或玄学内容选题时使用，结合采光通风动线给可执行建议，不作吉凶断言。"
+category: "Lifestyle"
+include_in_prompt: true
