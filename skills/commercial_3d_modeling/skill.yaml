@@ -1,0 +1,5 @@
+name: "commercial_3d_modeling"
+title: "商业3D建模与白模交付"
+description: "用户要白模、图生模型、高模武器道具、风格化角色或可交付商业模型时使用，按用途定规格并交付模型文件、预览和质检结果。"
+category: "Media"
+include_in_prompt: true

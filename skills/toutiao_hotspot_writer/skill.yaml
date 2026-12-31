@@ -1,0 +1,2 @@
+name: toutiao_hotspot_writer
+description: 根据每日热点写今日头条文章，标题正文标签一次交付，发布前用户确认。

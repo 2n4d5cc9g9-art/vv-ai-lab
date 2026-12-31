@@ -1,0 +1,5 @@
+name: "git_commit_conventional"
+title: "GitHub规范提交"
+description: "用户要提交代码、写commit message、整理GitHub仓库变更或拆分提交时使用，按Conventional Commits规范生成清晰提交说明。"
+category: "Development"
+include_in_prompt: true

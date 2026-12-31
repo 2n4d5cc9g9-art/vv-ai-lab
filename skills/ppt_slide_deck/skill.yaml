@@ -1,0 +1,5 @@
+name: "ppt_slide_deck"
+title: "PPT幻灯片生成与代做"
+description: "用户要做PPT、汇报、述职、年终总结、商业计划、课程作业或闲鱼PPT代做时使用，先定大纲和风格，再交付可编辑PPTX、PDF预览与配图。"
+category: "Productivity"
+include_in_prompt: true
