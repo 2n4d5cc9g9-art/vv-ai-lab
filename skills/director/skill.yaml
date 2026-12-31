@@ -1,0 +1,5 @@
+name: "director"
+title: "导演"
+description: "用户要导演、真人电影、短片统筹、表演指导、场面调度时使用，把剧本分镜机位情感声音剪辑统筹成一条片。"
+category: "Media"
+include_in_prompt: true
