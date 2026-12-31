@@ -1,0 +1,5 @@
+name: "cinematic_shot_language"
+title: "电影镜头语言与特写"
+description: "用户要电影镜头、特写、景别、焦段、构图、光影或高级感画面时使用，把镜头目的写进分镜和生成提示词。"
+category: "Media"
+include_in_prompt: true
